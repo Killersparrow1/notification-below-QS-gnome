@@ -1,0 +1,7 @@
+{
+  "uuid": "qs-inline-notifications@milas",
+  "name": "QS Inline Notifications",
+  "description": "Show notifications directly inside Quick Settings in a compact, scrollable panel.",
+  "shell-version": ["49"],
+  "version": 3
+}
